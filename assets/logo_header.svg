@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 72" width="260" height="72" role="img" aria-label="QRLite">
+  <style>
+    .qrlite-wordmark {
+      font-family: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 52px;
+      letter-spacing: -0.025em;
+      fill: #1f1c1a;
+    }
+    @media (prefers-color-scheme: dark) {
+      .qrlite-wordmark {
+        fill: #f5f2f6;
+      }
+    }
+  </style>
+  <text x="130" y="52" text-anchor="middle" class="qrlite-wordmark">QRLite</text>
+</svg>
