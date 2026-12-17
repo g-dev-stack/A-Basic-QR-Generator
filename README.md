@@ -1,28 +1,31 @@
-<div align="center">
-<!-- Warm Minimalist Header matching QRLite UI -->
+&lt;div align=&quot;center&quot;&gt;
+&lt;!-- Warm Minimalist Header matching A Basic QR Generator UI --&gt;
 <br>
-<h1>
-  <img src="./assets/logo-header.svg" alt="QRLite" height="64">
-</h1>
-<p>
-  <strong>Fast, private QR code &amp; barcode generator and scanner right in your browser, with no uploads, no tracking redirects, and no ads.</strong>
-</p>
-<!-- Aesthetic Status Badges matching the app's pill tags -->
-<p>
-  <img src="https://img.shields.io/badge/100%25_Offline-Zero_Trace-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Offline Zero-Trace">
-  <img src="https://img.shields.io/badge/Zero_Telemetry-No_Redirects-f5e6e0?style=for-the-badge&labelColor=faf2ef&color=8c4a32" alt="Zero Telemetry">
-  <img src="https://img.shields.io/badge/Single_HTML-Built--in_Engines-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File">
-</p>
+
+&lt;h1&gt;
+  &lt;img src=&quot;./assets/logo-header.svg&quot; alt=&quot;A Basic QR Generator&quot; height=&quot;64&quot;&gt;
+&lt;/h1&gt;
+&lt;p&gt;
+  &lt;strong&gt;Fast, private QR code &amp;amp; barcode generator and scanner right in your browser, with no uploads, no tracking redirects, and no ads.&lt;/strong&gt;
+&lt;/p&gt;
+&lt;!-- Aesthetic Status Badges matching the app&#39;s pill tags --&gt;
+&lt;p&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/100%25_Offline-Zero_Trace-d9e8dc?style=for-the-badge&amp;labelColor=e8f2ea&amp;color=2d5a3c&quot; alt=&quot;100% Offline Zero-Trace&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Zero_Telemetry-No_Redirects-f5e6e0?style=for-the-badge&amp;labelColor=faf2ef&amp;color=8c4a32&quot; alt=&quot;Zero Telemetry&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Single_HTML-Built--in_Engines-eceae4?style=for-the-badge&amp;labelColor=f5f4f0&amp;color=4a4843&quot; alt=&quot;Single HTML File&quot;&gt;
+&lt;/p&gt;
 <br>
-<!-- Primary Action Button matching QRLite's crimson accent CTA -->
-<a href="./QRLite.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_QRLite-f03737?style=for-the-badge&logoColor=white" alt="Download QRLite" height="42">
-</a>
-<p>
-  <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub>
-</p>
+
+&lt;!-- Primary Action Button matching A Basic QR Generator&#39;s crimson accent CTA --&gt;
+&lt;a href=&quot;./A-Basic-QR-Generator.html&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_QR_Generator-f03737?style=for-the-badge&amp;logoColor=white&quot; alt=&quot;Download A Basic QR Generator&quot; height=&quot;42&quot;&gt;
+&lt;/a&gt;
+&lt;p&gt;
+  &lt;sub&gt;&lt;em&gt;(If clicking opens the code view on GitHub, click the &lt;strong&gt;Download raw file&lt;/strong&gt; button on the right side to save it.)&lt;/em&gt;&lt;/sub&gt;
+&lt;/p&gt;
 <br>
-</div>
+
+&lt;/div&gt;
 
 ---
 
@@ -30,9 +33,9 @@
 
 ### 1. QR & Barcode Generator
 
-<p align="center">
-  <img src="./assets/image_1.png" alt="QRLite Generator Interface" width="100%">
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;./assets/image_1.png&quot; alt=&quot;A Basic QR Generator Interface&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
 
 * **Static QR & 1D Barcodes:** Generate QR Codes (Versions 1–40, ECC L/M/Q/H) and 7 linear barcode formats using built-in pure-JavaScript engines with zero external dependencies.
 * **Smart Payload Templates:** Quick builders for URLs, UPI Payments, Wi-Fi Auto-Connect, vCard Contacts, Crypto Addresses, Plain Text, Email, SMS, and Geo Coordinates.
@@ -42,9 +45,9 @@
 
 ### 2. Scan & Inspect
 
-<p align="center">
-  <img src="./assets/image_2.png" alt="QRLite Scanner Interface" width="100%">
-</p>
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;./assets/image_2.png&quot; alt=&quot;A Basic QR Generator Scanner Interface&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
 
 * **Live Camera & Image Drop:** Scan with your built-in or USB webcam (with torch and mirror controls) or drag, drop, and paste (`Ctrl+V`) images directly into browser RAM.
 * **Safe Payload Inspector:** Displays the exact decoded domain with anti-phishing warnings before you ever click a link, and cleanly parses Wi-Fi, UPI, and vCard fields.
@@ -64,26 +67,26 @@ There is nothing to install and no sign-up required. Everything runs inside your
 
 ## What You Can Do
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Privacy &amp; Offline Architecture</h4>
-      <ul>
-        <li><strong>Strict CSP Lock:</strong> Enforces <code>connect-src 'none'</code> in the HTML header so zero network requests can ever be made.</li>
-        <li><strong>Zero Storage:</strong> No <code>localStorage</code>, <code>sessionStorage</code>, cookies, or analytics—everything lives in volatile RAM.</li>
-        <li><strong>Direct Static Payloads:</strong> No tracking URL shorteners or intermediate redirects—your QR codes encode your exact data forever.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Exports, Printing &amp; Barcodes</h4>
-      <ul>
-        <li><strong>Vector &amp; High-DPI Exports:</strong> Download clean <code>.SVG</code>, <code>.PNG</code>, or <code>.JPG</code> files up to <code>4096 × 4096 px</code>, or copy directly to your clipboard.</li>
-        <li><strong>Printable A4 / US Letter Sheets:</strong> Tile any code into <code>1×1</code>, <code>2×2</code>, <code>3×4</code>, or <code>4×6</code> sticker grids with captions and cut lines for Print-to-PDF or sheet SVG export.</li>
-        <li><strong>Round-Trip Editing:</strong> Send any scanned payload straight into the Generator in one click.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
+      &lt;h4&gt;Privacy &amp;amp; Offline Architecture&lt;/h4&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Strict CSP Lock:&lt;/strong&gt; Enforces &lt;code&gt;connect-src &#39;none&#39;&lt;/code&gt; in the HTML header so zero network requests can ever be made.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Zero Storage:&lt;/strong&gt; No &lt;code&gt;localStorage&lt;/code&gt;, &lt;code&gt;sessionStorage&lt;/code&gt;, cookies, or analytics—everything lives in volatile RAM.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Direct Static Payloads:&lt;/strong&gt; No tracking URL shorteners or intermediate redirects—your QR codes encode your exact data forever.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
+      &lt;h4&gt;Exports, Printing &amp;amp; Barcodes&lt;/h4&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;Vector &amp;amp; High-DPI Exports:&lt;/strong&gt; Download clean &lt;code&gt;.SVG&lt;/code&gt;, &lt;code&gt;.PNG&lt;/code&gt;, or &lt;code&gt;.JPG&lt;/code&gt; files up to &lt;code&gt;4096 × 4096 px&lt;/code&gt;, or copy directly to your clipboard.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Printable A4 / US Letter Sheets:&lt;/strong&gt; Tile any code into &lt;code&gt;1×1&lt;/code&gt;, &lt;code&gt;2×2&lt;/code&gt;, &lt;code&gt;3×4&lt;/code&gt;, or &lt;code&gt;4×6&lt;/code&gt; sticker grids with captions and cut lines for Print-to-PDF or sheet SVG export.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Round-Trip Editing:&lt;/strong&gt; Send any scanned payload straight into the Generator in one click.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
 
 * **Built-In Non-Trademarked Center Icons:** Choose from clean geometric icons (**Wi-Fi**, **Link**, **Lock**, **Chat**, **Contact**, **Mail**, **Pin**, **Star**) or upload your own PNG/SVG logo with automatic High (`H`) error correction.
 * **Light & Dark Themes:** Warm daylight surface and deep obsidian dark mode with a single click.
@@ -105,9 +108,10 @@ There is nothing to install and no sign-up required. Everything runs inside your
 
 **Copyright © 2026 Gokul K L. All Rights Reserved.**
 
-QRLite is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
+A Basic QR Generator is **free for personal, non-commercial, offline use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](https://www.google.com/search?q=.%2FLICENSE) file for full details.
 
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
   <br>
-  <code>Your codes never leave your device.</code>
-</div>
+
+  &lt;code&gt;Your codes never leave your device.&lt;/code&gt;
+&lt;/div&gt;

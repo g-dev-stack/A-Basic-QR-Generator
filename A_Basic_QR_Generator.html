@@ -4,11 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: blob:; img-src 'self' data: blob:; connect-src 'none';" />
-  <title>QRLite — QR Code Generator &amp; Scanner</title>
+  <title>A Basic QR Generator — QR Code Generator &amp; Scanner</title>
+  <meta name="application-name" content="A Basic QR Generator" />
+  <meta name="author" content="Gokul K L" />
+  <meta name="copyright" content="© 2026 Gokul K L. All rights reserved. Personal, non-commercial use only." />
 
   <style>
     /* ============================================================
-       QRLITE DESIGN SYSTEM — QR CODE GENERATOR & SCANNER
+       A BASIC QR GENERATOR DESIGN SYSTEM — QR CODE GENERATOR & SCANNER
        100% Self-Contained Offline Single-File Edition
        ============================================================ */
     :root {
@@ -225,7 +228,7 @@
       width: 100vw;
     }
 
-    /* Borderless Floating QRLite HeaderBar */
+    /* Borderless Floating A Basic QR Generator HeaderBar */
     .headerbar {
       height: var(--header-h);
       min-height: var(--header-h);
@@ -447,7 +450,7 @@
       display: flex;
       min-height: 0;
       overflow: hidden;
-      padding: 0 20px 20px;
+      padding: 0 20px 10px;
       gap: 18px;
     }
 
@@ -1222,6 +1225,17 @@
       transform: translateY(0);
     }
 
+    /* Footer Copyright Bar */
+    .app-footer {
+      flex-shrink: 0;
+      padding: 6px 20px 10px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-subtle);
+      user-select: none;
+    }
+
     .hidden { display: none !important; }
 
     @media (max-width: 960px) {
@@ -1256,10 +1270,10 @@
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <div class="app-shell">
-    <!-- QRLite Floating HeaderBar -->
+    <!-- A Basic QR Generator Floating HeaderBar -->
     <header class="headerbar">
       <div class="hb-left">
-        <span class="brand-title">QRLITE</span>
+        <span class="brand-title">A Basic QR Generator</span>
         <div class="module-pill" title="QR Code Generator &amp; Scanner">
           <div class="module-icon">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1311,7 +1325,7 @@
 
     <!-- Module Title Header -->
     <section class="module-hero">
-      <h1 class="module-hero-title">QRLite</h1>
+      <h1 class="module-hero-title">A Basic QR Generator</h1>
       <p class="module-hero-sub">Generate static QR codes &amp; 1D barcodes, print A4/Letter sheets, or scan via camera and image drop completely in browser RAM.</p>
     </section>
 
@@ -1701,6 +1715,7 @@
         </div>
       </aside>
     </main>
+    <footer class="app-footer">© 2026 Gokul K L. All rights reserved. Personal, non-commercial use only.</footer>
   </div>
 
   <!-- Printable Sheet Modal (A4 / US Letter PDF & SVG) -->
@@ -1763,11 +1778,11 @@
   <div id="offlineModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="offlineModalTitle">
     <div class="modal-dialog">
       <div class="modal-header">
-        <span id="offlineModalTitle">QRLite — Zero-Trace Architecture</span>
+        <span id="offlineModalTitle">A Basic QR Generator — Zero-Trace Architecture</span>
         <button id="btnCloseOfflineModal" class="icon-btn" aria-label="Close">✕</button>
       </div>
       <div class="modal-body">
-        <p><strong>QRLite</strong> is a single, self-contained HTML file. All QR codes (Versions 1–40) and 1D barcodes are generated using built-in pure JavaScript engines with zero external dependencies.</p>
+        <p><strong>A Basic QR Generator</strong> is a single, self-contained HTML file. All QR codes (Versions 1–40) and 1D barcodes are generated using built-in pure JavaScript engines with zero external dependencies.</p>
         <ul style="padding-left: 18px; display: flex; flex-direction: column; gap: 6px;">
           <li><strong>Zero Network Requests:</strong> Enforced by an inline Content Security Policy (<code>connect-src 'none'</code>). Open your browser's DevTools → <em>Network</em> tab to verify 0 requests.</li>
           <li><strong>Zero Storage:</strong> No <code>localStorage</code>, <code>sessionStorage</code>, cookies, or telemetry. Everything lives in volatile RAM and vanishes when you close the tab or click <strong>Clear</strong>.</li>
@@ -1802,10 +1817,10 @@
         templates: {
           url: { url: 'https://example.org' },
           upi: { pa: 'merchant@upi', pn: 'Local Cafe', am: '250', tn: 'Coffee Order' },
-          wifi: { ssid: 'QRLite-Guest', password: 'correct-horse-battery', enc: 'WPA', hidden: false },
+          wifi: { ssid: 'A-Basic-QR-Generator-Guest', password: 'correct-horse-battery', enc: 'WPA', hidden: false },
           vcard: { name: 'Ada Lovelace', phone: '+91 98765 43210', email: 'ada@example.org', org: 'Analytical Engines', url: 'https://example.org' },
           crypto: { network: 'bitcoin', address: 'bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh', amount: '', label: '' },
-          text: { text: 'Hello from QRLite — 100% Private & Offline' },
+          text: { text: 'Hello from A Basic QR Generator — 100% Private & Offline' },
           email: { to: 'hello@example.org', subject: 'Greetings', body: 'Sent via static QR code.' },
           sms: { phone: '+91 98765 43210', message: 'On my way!' },
           geo: { lat: '8.5241', lng: '76.9366' },
@@ -3211,7 +3226,7 @@
       function exportSvg() {
         if (!state.currentSvgString) return showToast('Enter content before exporting');
         const blob = new Blob([state.currentSvgString], { type: 'image/svg+xml;charset=utf-8' });
-        downloadBlob(blob, `qrlite-${state.symbology.toLowerCase()}.svg`);
+        downloadBlob(blob, `a-basic-qr-generator-${state.symbology.toLowerCase()}.svg`);
         showToast('Vector .SVG downloaded');
       }
 
@@ -3221,7 +3236,7 @@
         try {
           const mime = ext === 'jpg' ? 'image/jpeg' : 'image/png';
           const blob = await svgToRasterBlob(mime, size, ext === 'jpg');
-          downloadBlob(blob, `qrlite-${state.symbology.toLowerCase()}-${size}px.${ext}`);
+          downloadBlob(blob, `a-basic-qr-generator-${state.symbology.toLowerCase()}-${size}px.${ext}`);
           showToast(`${size}px .${ext.toUpperCase()} downloaded`);
         } catch (err) {
           showToast(err.message);
@@ -3380,7 +3395,7 @@
           ${cellsSvg}
         </svg>`;
         const blob = new Blob([sheetSvg], { type: 'image/svg+xml;charset=utf-8' });
-        downloadBlob(blob, `qrlite-sheet-${state.printPaper}-${state.printGrid}.svg`);
+        downloadBlob(blob, `a-basic-qr-generator-sheet-${state.printPaper}-${state.printGrid}.svg`);
         showToast('Printable sheet .SVG downloaded');
       }
 
@@ -3905,9 +3920,9 @@
         } else if (state.symbology === 'codabar' && !/^[0-9\-$:/.+]+$/.test(state.templates.barcode1d.value)) {
           state.templates.barcode1d.value = 'A123456B';
         } else if (state.symbology === 'CODE128' && !state.templates.barcode1d.value) {
-          state.templates.barcode1d.value = 'QRLITE-128';
+          state.templates.barcode1d.value = 'A-BASIC-QR-128';
         } else if (state.symbology === 'CODE39' && !state.templates.barcode1d.value) {
-          state.templates.barcode1d.value = 'QRLITE';
+          state.templates.barcode1d.value = 'A-BASIC-QR';
         }
         updateSymbologyUI();
       });
