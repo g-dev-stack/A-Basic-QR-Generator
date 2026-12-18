@@ -1,5 +1,5 @@
 <div align="center">
-<!-- Warm Minimalist Header matching A Basic QR Generator UI -->
+<!-- Google Material 3 Header matching A Basic QR Generator UI -->
 <br>
 
 <h1>
@@ -8,17 +8,17 @@
 <p>
   <strong>Fast, private QR code &amp; barcode generator and scanner right in your browser, with no uploads, no tracking redirects, and no ads.</strong>
 </p>
-<!-- Aesthetic Status Badges matching the app's pill tags -->
+<!-- Material 3 Pill Status Badges -->
 <p>
-  <img src="https://img.shields.io/badge/100%25_Offline-Zero_Trace-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="100% Offline Zero-Trace">
-  <img src="https://img.shields.io/badge/Zero_Telemetry-No_Redirects-f5e6e0?style=for-the-badge&labelColor=faf2ef&color=8c4a32" alt="Zero Telemetry">
-  <img src="https://img.shields.io/badge/Single_HTML-Built--in_Engines-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="Single HTML File">
+  <img src="./assets/badge-local.svg" alt="100% Offline: Zero Trace" height="32">
+  <img src="./assets/badge-telemetry.svg" alt="Zero Telemetry: No Redirects" height="32">
+  <img src="./assets/badge-offline.svg" alt="Single HTML: Built-in Engines" height="32">
 </p>
 <br>
 
-<!-- Primary Action Button matching A Basic QR Generator's crimson accent CTA -->
+<!-- Primary Action Button (Material 3 Pill) -->
 <a href="./A_Basic_QR_Generator.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_A_Basic_QR_Generator-f03737?style=for-the-badge&logoColor=white" alt="Download A Basic QR Generator" height="42">
+  <img src="./assets/btn-download.svg" alt="Download A Basic QR Generator" height="44">
 </a>
 <p>
   <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub>
@@ -89,7 +89,7 @@ There is nothing to install and no sign-up required. Everything runs inside your
 </table>
 
 * **Built-In Non-Trademarked Center Icons:** Choose from clean geometric icons (**Wi-Fi**, **Link**, **Lock**, **Chat**, **Contact**, **Mail**, **Pin**, **Star**) or upload your own PNG/SVG logo with automatic High (`H`) error correction.
-* **Light & Dark Themes:** Warm daylight surface and deep obsidian dark mode with a single click.
+* **Light & Dark Themes:** Clean Material 3 light and dark tonal themes with a single click.
 
 ---
 
